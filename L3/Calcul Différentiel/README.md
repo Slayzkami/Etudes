@@ -70,7 +70,7 @@ L3/Calcul Différentiel/
 | 6 | **Montrer qu'une application est une norme** ; $\lvert \mathrm{tr}(X)\rvert\le C\lVert X\rVert$ | 2 sur 3 | [[montrer-norme]], [[continuite-application-lineaire]] |
 | 7 | Classe $\mathcal C^1$, gradient, plan tangent | 1 sur 3 | [[montrer-classe-c1]], [[gradient]] |
 
-Pour l'Écrit 2 (chapitres 4 et 5), je n'ai pas d'annale : les exercices du polycopié du chapitre 5 servent de référence → [[montrer-diffeomorphisme]], [[fonction-implicite]].
+Écrit 2 2025-2026 (3 exercices) : fonction implicite avec DL et limite ; extrema à 3 variables (système symétrique, point-selle par points tests) ; différentiabilité d'un quotient $f/g$ avec des $o(h)$ → [[fonction-implicite]], [[etudier-points-critiques]], [[differentiabilite-par-definition]].
 
 ## 📚 Ressources utiles
 Toutes dans [fichiers](fichiers/) :
@@ -82,6 +82,7 @@ Toutes dans [fichiers](fichiers/) :
 - Contrôles blancs de 30 min sur les TD4 et TD5 (6 sujets, sans corrigé) : [cd-controles-blancs-td4-td5.pdf](fichiers/cd-controles-blancs-td4-td5.pdf)
 - TCE3 2025-2026 : [sujet](fichiers/cd-tce3-2025-2026-sujet.jpg) ([corrigé](fichiers/cd-tce3-2025-2026-corrige.pdf))
 - TCE4 (démonstration de l'inversion locale et des fonctions implicites) : [sujet](fichiers/cd-tce4-sujet.pdf) ([corrigé](fichiers/cd-tce4-corrige.pdf))
+- **Écrit 2** : [sujet 2025-2026](fichiers/cd-ecrit2-2025-2026-sujet.jpg) · [fiche méthodes](fichiers/cd-ecrit2-fiche-methodes.pdf) · [banque d'exercices (3 niveaux)](fichiers/cd-ecrit2-banque-exercices.pdf) · [3 sujets blancs](fichiers/cd-ecrit2-sujets-blancs.pdf)
 - Partiels blancs : [n° 5](fichiers/cd-partiel-blanc-5.pdf) ([corrigé](fichiers/cd-partiel-blanc-5-corrige.pdf)), [n° 6](fichiers/cd-partiel-blanc-6.pdf) ([corrigé](fichiers/cd-partiel-blanc-6-corrige.pdf))
 
 ## ❓ Questions à poser au prof
