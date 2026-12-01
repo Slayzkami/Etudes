@@ -82,6 +82,7 @@ Toutes dans [fichiers](fichiers/) :
 - Contrôles blancs de 30 min sur les TD4 et TD5 (6 sujets, sans corrigé) : [cd-controles-blancs-td4-td5.pdf](fichiers/cd-controles-blancs-td4-td5.pdf)
 - TCE3 2025-2026 : [sujet](fichiers/cd-tce3-2025-2026-sujet.jpg) ([corrigé](fichiers/cd-tce3-2025-2026-corrige.pdf))
 - TCE4 (démonstration de l'inversion locale et des fonctions implicites) : [sujet](fichiers/cd-tce4-sujet.pdf) ([corrigé](fichiers/cd-tce4-corrige.pdf))
+- Résumé du chapitre 5 (difféomorphismes, inversion locale, fonctions implicites) : [cd-resume-chapitre5.pdf](fichiers/cd-resume-chapitre5.pdf)
 - **Écrit 2** : [sujet 2025-2026](fichiers/cd-ecrit2-2025-2026-sujet.jpg) · [fiche méthodes](fichiers/cd-ecrit2-fiche-methodes.pdf) · [banque d'exercices (3 niveaux)](fichiers/cd-ecrit2-banque-exercices.pdf) · [3 sujets blancs](fichiers/cd-ecrit2-sujets-blancs.pdf)
 - Partiels blancs : [n° 5](fichiers/cd-partiel-blanc-5.pdf) ([corrigé](fichiers/cd-partiel-blanc-5-corrige.pdf)), [n° 6](fichiers/cd-partiel-blanc-6.pdf) ([corrigé](fichiers/cd-partiel-blanc-6-corrige.pdf))
 
