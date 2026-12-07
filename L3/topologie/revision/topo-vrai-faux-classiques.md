@@ -44,6 +44,24 @@ Cacher la colonne de droite, répondre, puis comparer. · [[topo-plan-de-revisio
 | $d(A,B)=0\Rightarrow A\cap B\neq\emptyset$ | **Faux** | $]0,1[$ et $]1,2[$ ; même deux fermés : $\{n\}$ et $\{n+\frac1n\}$ → [[topo-distance-a-une-partie]] |
 | $N(x_n)\to N(\ell)\Rightarrow x_n\to\ell$ | **Faux** | $(-1)^n$ → [[topo-convergence-evn]] |
 
+## 🔗 Connexité (TD 3)
+
+> [!WARNING] ⚠️ Question d'examen possible (annoncée en TD le 7 décembre)
+> « $A$ connexe ⟹ $A\times B$ connexe ? » **Faux tel quel** : il faut **$A$ et $B$ connexes**.
+> - Contre-exemple : $A=[0,1]$, $B=\{0,1\}$ ; $A\times B$ = deux segments disjoints, non connexe.
+> - Énoncé juste : $A,B$ non vides. $A\times B$ connexe $\iff$ $A$ et $B$ connexes.
+> - ($\Leftarrow$) Fixer $p=(a,b)$. Pour $q=(a',b')$, $C_q=(A\times\{b\})\cup(\{a'\}\times B)$ est connexe : deux connexes (images de $A$ et $B$ par $x\mapsto(x,b)$ et $y\mapsto(a',y)$, continues) qui se rencontrent en $(a',b)$. Tous les $C_q$ contiennent $p$, et $A\times B=\bigcup_q C_q$ : connexe (réunion de connexes ayant un point commun).
+> - ($\Rightarrow$) $\pi_1(x,y)=x$ est continue et $\pi_1(A\times B)=A$ (car $B\neq\emptyset$) : image continue d'un connexe.
+
+| Affirmation | Réponse | Justification |
+|---|---|---|
+| $\mathbb R^2\setminus\{0\}$ est connexe | **Vrai** | $=\varphi(]0,+\infty[\times\mathbb R)$, $\varphi(r,\theta)=(r\cos\theta,r\sin\theta)$ continue ; ou 4 demi-plans convexes qui se recollent |
+| $\mathbb R\setminus\{0\}$ est connexe | **Faux** | $]-\infty,0[\,\cup\,]0,+\infty[$ : deux ouverts disjoints non vides |
+| $\mathbb R^2\setminus[0,1]^2$ est connexe | **Vrai** | $\{y>1\}\cup\{y<0\}\cup\{x>1\}\cup\{x<0\}$, convexes recollés en $(2,2)$, $(2,-1)$, $(-1,-1)$ |
+| $\mathbb R^2\setminus[0,1]^2$ est convexe | **Faux** | milieu de $(-1,\frac12)$ et $(2,\frac12)$ dans le carré |
+| $A$ non connexe, $B\neq\emptyset$ ⟹ $A\times B$ non connexe | **Vrai** | projection $\pi_1$ |
+| Convexe ⟹ connexe | **Vrai** | connexe par arcs par les segments |
+
 ## 🔗 Liens
 
 - [[topo-exemples-et-contre-exemples]] · [[topo-mes-erreurs]] · [[topo-reconnaitre-exercice]]
