@@ -109,6 +109,15 @@ Les erreurs que j'ai **réellement** faites (bilan du 5 novembre, séances du 6 
 > ❌ « Les points de $A$ hors de $G$ sont les $(a,0)$ » — mais $(a,0)\notin A$ (il faut $y>0$).
 > ✅ Comparer les conditions : $A$ permet $x=0$, $G$ non : ce sont les $(0,a)$, $a>0$ ; suite $(-\frac1n,a)\notin A\to(0,a)$.
 
+> [!WARNING] 22. Frontière à l'envers (séance du 8 décembre)
+> ❌ « $\operatorname{Fr}A=\operatorname{Int}A\setminus\bar A$ » — c'est toujours $\emptyset$ car $\operatorname{Int}A\subset\bar A$.
+> ✅ $\operatorname{Fr}A=\bar A\setminus\operatorname{Int}A$ : le « grand » moins le « petit ».
+> **Contrôle** : chaîne $\operatorname{Int}A\subset A\subset\bar A$ ; on enlève toujours le plus petit du plus grand.
+
+> [!WARNING] 23. « Inégalité triangulaire » pour transférer une convergence entre normes (séance du 8 décembre)
+> ❌ Invoquer l'inégalité triangulaire.
+> ✅ Remplacer $x$ par $x_n-\ell$ dans $\|x\|'\le\beta\|x\|$ puis encadrer : $0\le\|x_n-\ell\|'\le\beta\|x_n-\ell\|\to0$.
+
 ## Distances, continuité
 
 > [!WARNING] 13. Affirmer l'étape clé sans la prouver
