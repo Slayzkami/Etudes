@@ -118,6 +118,24 @@ Les erreurs que j'ai **réellement** faites (bilan du 5 novembre, séances du 6 
 > ❌ Invoquer l'inégalité triangulaire.
 > ✅ Remplacer $x$ par $x_n-\ell$ dans $\|x\|'\le\beta\|x\|$ puis encadrer : $0\le\|x_n-\ell\|'\le\beta\|x_n-\ell\|\to0$.
 
+> [!WARNING] 24. « La réunion de deux connexes est connexe » (sujet type n°2, 13 décembre — 3e fois)
+> ❌ Répondre VRAI.
+> ✅ FAUX : $[0,1]\cup[2,3]$. Vrai **seulement** s'ils ont un point commun.
+> **Contrôle** : chaque fois que j'écris « réunion de connexes », j'écris le point commun juste après.
+
+> [!WARNING] 25. « Non bornée, donc pas métriquement équivalente » (sujet type n°2)
+> ❌ $\delta(x,y)=|x^3-y^3|$ : « $\delta(n,0)=n^3\to\infty$, non bornée, donc pas équivalente ». Mais $|x-y|$ est aussi non bornée !
+> ✅ Comparer le **rapport** : $\frac{\delta(n,0)}{d(n,0)}=n^2\to\infty$, donc aucun $\beta$ avec $\delta\le\beta d$.
+> **Contrôle** : la règle « bornée / non bornée » ne marche que si **l'une est bornée et l'autre non**.
+
+> [!WARNING] 26. Justifier la séparation par la continuité (sujet type n°2)
+> ❌ « $x^3=y^3\iff x=y$ car $\sqrt[3]{\cdot}$ est continue ».
+> ✅ Car $t\mapsto t^3$ est **injective** (strictement croissante) sur $\mathbb R$.
+
+> [!WARNING] 27. Écrire une inclusion fausse pour « borné » (sujet type n°2)
+> ❌ « $D$ est contenu dans $C$ » (le diamètre n'est pas dans le cercle).
+> ✅ « $Z\subset[-2,2]^2$ car $|x|,|y|\le2$ sur chaque morceau ».
+
 ## Distances, continuité
 
 > [!WARNING] 13. Affirmer l'étape clé sans la prouver
